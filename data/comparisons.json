@@ -262,5 +262,37 @@
   "reason": "Known different trees (human)",
   "source": "human",
   "date": "2026-11-15"
+ },
+ {
+  "a": "118779d1-3913-4712-a901-81dd468ddf35",
+  "b": "faa4ea88-42e5-43ae-948c-40a5fb433e4f",
+  "same_probability": 0.08,
+  "reason": "Setting differs: T036 is a dense low bushy hedge without the tall tree; sapling shape differs",
+  "source": "claude",
+  "date": "2026-11-28"
+ },
+ {
+  "a": "12328eac-d240-4c8a-a4ec-1d4ed90bd9cb",
+  "b": "45ab9e47-15bd-4496-b5ac-4bc768ed519d",
+  "same_probability": 0.45,
+  "reason": "Same style bramble bank with hedge trees behind, but new photos show only a broken stem and no sapling; cannot confirm",
+  "source": "claude",
+  "date": "2026-11-28"
+ },
+ {
+  "a": "3ae7efa1-1bce-40dd-96f1-3e15bfdfa99e",
+  "b": "faa4ea88-42e5-43ae-948c-40a5fb433e4f",
+  "same_probability": 0.9,
+  "reason": "Same tall multi-stem tree on left, bramble bank and slender tree behind; oak sapling with same leader/branching in front",
+  "source": "claude",
+  "date": "2026-11-28"
+ },
+ {
+  "a": "45ab9e47-15bd-4496-b5ac-4bc768ed519d",
+  "b": "5f35eaef-5935-469f-acb3-f75475d34520",
+  "same_probability": 0.4,
+  "reason": "Bramble bank with trees behind is similar but no sapling visible in new photos, only a broken stem; cannot tell",
+  "source": "claude",
+  "date": "2026-11-28"
  }
 ]

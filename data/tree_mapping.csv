@@ -68,6 +68,7 @@ d0f78e17-4351-404e-b94e-795b98c898e8,T031,auto,1.00,2026-03-16,,New tree; no oth
 f4a4e5d6-2cf0-4d07-b69b-26e722fc91d6,T033,auto,1.00,2026-03-20,,New tree; no other tree nearby.,2026-11-15
 4ad68607-361b-4644-8532-d8b2c98147f0,T034,auto,1.00,2026-03-20,,New tree; no other tree nearby. Same-day rule excluded T033.,2026-11-15
 3ae7efa1-1bce-40dd-96f1-3e15bfdfa99e,T035,auto,1.00,2026-05-24,,New tree; no other tree nearby.,2026-11-15
+faa4ea88-42e5-43ae-948c-40a5fb433e4f,T035,auto,0.90,2026-11-19,3ae7efa1-1bce-40dd-96f1-3e15bfdfa99e,Photos match T035.,2026-11-28
 118779d1-3913-4712-a901-81dd468ddf35,T036,auto,1.00,2026-05-24,,New tree; no other tree nearby. Same-day rule excluded T035.,2026-11-15
 360987d4-1841-46b7-a464-2df78ea4967e,T037,auto,1.00,2026-05-24,,New tree; no other tree nearby.,2026-11-15
 a41b6eac-2944-4012-bf7a-8141283b1e83,T038,auto,1.00,2026-09-23,,New tree; no other tree nearby.,2026-11-15
@@ -99,3 +100,10 @@ aaf629c3-5a04-4c5a-96bf-64faf0da8891,T062,uncertain,0.60,2026-05-24,67aa6b34-35c
 2e30d4f7-7368-498e-a54a-452dd505bd11,T063,uncertain,0.60,2026-05-24,67aa6b34-35ca-40b8-82b0-45a13b45ceb1,New tree; could be T057. Same-day rule excluded T062.,2026-11-15
 384e2f89-c8ae-4d15-ac52-0eefb03175bd,T064,auto,1.00,2026-05-24,,"New tree; no other tree nearby. Same-day rule excluded T062, T063.",2026-11-15
 1fd0264c-caff-4d97-85b0-f30bc08d0af4,T065,uncertain,0.65,2026-05-24,aec0da15-7264-417d-ac30-e1d222fa5565,New tree; could be T005. Same-day rule excluded T006.,2026-11-15
+91815458-04b9-451f-80ec-e4e181f1c248,T066,auto,1.00,2026-11-16,,New tree; no other tree nearby.,2026-11-28
+716e6d19-361c-406c-9c57-a28f8baf5fa2,T067,auto,1.00,2026-11-18,,New tree; no other tree nearby.,2026-11-28
+08aa3776-d00c-49b0-9a55-401d3616d3f7,T068,auto,1.00,2026-11-18,,New tree; no other tree nearby.,2026-11-28
+20945e31-bdf6-4159-a222-8492c64a569e,T069,auto,1.00,2026-11-18,,New tree; no other tree nearby.,2026-11-28
+88083c04-c268-4bf8-a387-b62bacd009fe,T070,auto,1.00,2026-11-19,,New tree; no other tree nearby.,2026-11-28
+97ab9121-2ca9-49d6-af6c-33deba969eb3,T071,auto,1.00,2026-11-24,,New tree; no other tree nearby.,2026-11-28
+45ab9e47-15bd-4496-b5ac-4bc768ed519d,T072,uncertain,0.55,2026-11-26,12328eac-d240-4c8a-a4ec-1d4ed90bd9cb,New tree; could be T001.,2026-11-28
